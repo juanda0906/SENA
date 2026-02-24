@@ -1,0 +1,37 @@
+[
+  {
+    "id_ComIns": 1,
+    "id_competencia": 1,
+    "id_Instructor": 1
+  },
+  {
+    "id_ComIns": 2,
+    "id_competencia": 2,
+    "id_Instructor": 1
+  },
+  {
+    "id_ComIns": 3,
+    "id_competencia": 3,
+    "id_Instructor": 2
+  },
+  {
+    "id_ComIns": 4,
+    "id_competencia": 4,
+    "id_Instructor": 2
+  },
+  {
+    "id_ComIns": 5,
+    "id_competencia": 5,
+    "id_Instructor": 3
+  },
+  {
+    "id_ComIns": 6,
+    "id_competencia": 6,
+    "id_Instructor": 3
+  },
+  {
+    "id_ComIns": 7,
+    "id_competencia": 7,
+    "id_Instructor": 4
+  }
+]

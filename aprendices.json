@@ -1,0 +1,32 @@
+[
+  {
+    "id_Aprendiz": 1,
+    "nombre_Apr": "Carlos",
+    "apellidos_Apr": "Ramírez Torres",
+    "email_Apr": "carlos.ramirez@gmail.com"
+  },
+  {
+    "id_Aprendiz": 2,
+    "nombre_Apr": "Laura",
+    "apellidos_Apr": "Mendoza Pérez",
+    "email_Apr": "laura.mendoza@gmail.com"
+  },
+  {
+    "id_Aprendiz": 3,
+    "nombre_Apr": "Diego",
+    "apellidos_Apr": "López Vargas",
+    "email_Apr": "diego.lopez@gmail.com"
+  },
+  {
+    "id_Aprendiz": 4,
+    "nombre_Apr": "Valentina",
+    "apellidos_Apr": "Castro Ríos",
+    "email_Apr": "valentina.castro@gmail.com"
+  },
+  {
+    "id_Aprendiz": 5,
+    "nombre_Apr": "Andrés",
+    "apellidos_Apr": "Morales Quintero",
+    "email_Apr": "andres.morales@gmail.com"
+  }
+]

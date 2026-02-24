@@ -1,0 +1,37 @@
+[
+  {
+    "id_Programa_Competencia": 1,
+    "id_Programa": 1,
+    "id_competencia": 1
+  },
+  {
+    "id_Programa_Competencia": 2,
+    "id_Programa": 1,
+    "id_competencia": 2
+  },
+  {
+    "id_Programa_Competencia": 3,
+    "id_Programa": 2,
+    "id_competencia": 3
+  },
+  {
+    "id_Programa_Competencia": 4,
+    "id_Programa": 2,
+    "id_competencia": 4
+  },
+  {
+    "id_Programa_Competencia": 5,
+    "id_Programa": 3,
+    "id_competencia": 5
+  },
+  {
+    "id_Programa_Competencia": 6,
+    "id_Programa": 3,
+    "id_competencia": 6
+  },
+  {
+    "id_Programa_Competencia": 7,
+    "id_Programa": 3,
+    "id_competencia": 7
+  }
+]

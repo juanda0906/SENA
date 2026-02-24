@@ -1,0 +1,10 @@
+[
+  {
+    "id_Modalidad": 1,
+    "Tipo": "Presencial"
+  },
+  {
+    "id_Modalidad": 2,
+    "Tipo": "Virtual"
+  }
+]

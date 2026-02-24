@@ -1,0 +1,32 @@
+[
+  {
+    "id_Ficha": 1,
+    "id_Aprendiz": 1,
+    "id_Instructor": 1,
+    "id_Programa": 1
+  },
+  {
+    "id_Ficha": 2,
+    "id_Aprendiz": 2,
+    "id_Instructor": 2,
+    "id_Programa": 2
+  },
+  {
+    "id_Ficha": 3,
+    "id_Aprendiz": 3,
+    "id_Instructor": 3,
+    "id_Programa": 3
+  },
+  {
+    "id_Ficha": 4,
+    "id_Aprendiz": 4,
+    "id_Instructor": 4,
+    "id_Programa": 4
+  },
+  {
+    "id_Ficha": 5,
+    "id_Aprendiz": 5,
+    "id_Instructor": 5,
+    "id_Programa": 5
+  }
+]

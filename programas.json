@@ -1,0 +1,37 @@
+[
+  {
+    "id_Programa": 1,
+    "nombre_Programa": "Tecnólogo en Análisis y Desarrollo de Software",
+    "duracion_Mes": 24,
+    "id_Aprendiz": 1,
+    "id_Modalidad": 1
+  },
+  {
+    "id_Programa": 2,
+    "nombre_Programa": "Tecnólogo en Gestión de Redes",
+    "duracion_Mes": 18,
+    "id_Aprendiz": 2,
+    "id_Modalidad": 2
+  },
+  {
+    "id_Programa": 3,
+    "nombre_Programa": "Tecnólogo en Diseño Multimedia",
+    "duracion_Mes": 20,
+    "id_Aprendiz": 3,
+    "id_Modalidad": 1
+  },
+  {
+    "id_Programa": 4,
+    "nombre_Programa": "Tecnólogo en Gestión Empresarial",
+    "duracion_Mes": 22,
+    "id_Aprendiz": 4,
+    "id_Modalidad": 2
+  },
+  {
+    "id_Programa": 5,
+    "nombre_Programa": "Técnico en Contabilidad",
+    "duracion_Mes": 12,
+    "id_Aprendiz": 5,
+    "id_Modalidad": 1
+  }
+]

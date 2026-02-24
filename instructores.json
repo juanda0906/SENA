@@ -1,0 +1,37 @@
+[
+  {
+    "id_Instructor": 1,
+    "nombre_Ins": "Ana",
+    "apellido_Ins": "Gómez Ruiz",
+    "especialidad_Ins": "Desarrollo de Software",
+    "email_Ins": "ana.gomez@sena.edu.co"
+  },
+  {
+    "id_Instructor": 2,
+    "nombre_Ins": "Jorge",
+    "apellido_Ins": "Herrera Castro",
+    "especialidad_Ins": "Redes y Telecomunicaciones",
+    "email_Ins": "jorge.herrera@sena.edu.co"
+  },
+  {
+    "id_Instructor": 3,
+    "nombre_Ins": "María",
+    "apellido_Ins": "Suárez Jiménez",
+    "especialidad_Ins": "Diseño Gráfico",
+    "email_Ins": "maria.suarez@sena.edu.co"
+  },
+  {
+    "id_Instructor": 4,
+    "nombre_Ins": "Roberto",
+    "apellido_Ins": "Pineda Lozano",
+    "especialidad_Ins": "Gestión Empresarial",
+    "email_Ins": "roberto.pineda@sena.edu.co"
+  },
+  {
+    "id_Instructor": 5,
+    "nombre_Ins": "Claudia",
+    "apellido_Ins": "Vargas Mora",
+    "especialidad_Ins": "Contabilidad y Finanzas",
+    "email_Ins": "claudia.vargas@sena.edu.co"
+  }
+]

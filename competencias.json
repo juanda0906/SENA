@@ -1,0 +1,44 @@
+[
+  {
+    "id_competencia": 1,
+    "nombre_Competencia": "Construcción de Software",
+    "horas_competencia": 240,
+    "tipo_Competencia": "Técnica"
+  },
+  {
+    "id_competencia": 2,
+    "nombre_Competencia": "Base de Datos",
+    "horas_competencia": 120,
+    "tipo_Competencia": "Técnica"
+  },
+  {
+    "id_competencia": 3,
+    "nombre_Competencia": "Configuración de Redes",
+    "horas_competencia": 180,
+    "tipo_Competencia": "Técnica"
+  },
+  {
+    "id_competencia": 4,
+    "nombre_Competencia": "Seguridad Informática",
+    "horas_competencia": 100,
+    "tipo_Competencia": "Complementaria"
+  },
+  {
+    "id_competencia": 5,
+    "nombre_Competencia": "Diseño de Interfaces",
+    "horas_competencia": 150,
+    "tipo_Competencia": "Técnica"
+  },
+  {
+    "id_competencia": 6,
+    "nombre_Competencia": "Producción Audiovisual",
+    "horas_competencia": 200,
+    "tipo_Competencia": "Técnica"
+  },
+  {
+    "id_competencia": 7,
+    "nombre_Competencia": "Comunicación Efectiva",
+    "horas_competencia": 60,
+    "tipo_Competencia": "Transversal"
+  }
+]
